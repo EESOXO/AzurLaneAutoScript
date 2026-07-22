@@ -67,3 +67,13 @@ Freebies:
 # ==================== DailyMission ====================
 
 # ==================== Opsi ====================
+
+# ==================== WenJianChangSheng ====================
+
+WenJianChangShengDaily:
+  Scheduler:
+    Enable: false
+
+WenJianChangShengDailyBilibili:
+  Scheduler:
+    Enable: false

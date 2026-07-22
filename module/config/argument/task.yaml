@@ -346,3 +346,16 @@ Tool:
       - AzurLaneUncensored
     GameManager:
       - GameManager
+
+# ==================== WenJianChangSheng ====================
+
+WenJianChangSheng:
+  menu: 'collapse'
+  page: 'setting'
+  tasks:
+    WenJianChangShengDaily:
+      - Scheduler
+      - WenJianChangSheng
+    WenJianChangShengDailyBilibili:
+      - Scheduler
+      - WenJianChangSheng

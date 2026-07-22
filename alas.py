@@ -1,4 +1,4 @@
-import os
+﻿import os
 import re
 import threading
 import time
@@ -430,6 +430,14 @@ class AzurLaneAutoScript:
     def game_manager(self):
         from module.daemon.game_manager import GameManager
         GameManager(config=self.config, device=self.device, task="GameManager").run()
+
+    def wen_jian_chang_sheng_daily(self):
+        from module.wen_jian_chang_sheng.wen_jian_chang_sheng import WenJianChangShengDaily
+        WenJianChangShengDaily(config=self.config, device=self.device).run()
+
+    def wen_jian_chang_sheng_daily_bilibili(self):
+        from module.wen_jian_chang_sheng.wen_jian_chang_sheng import WenJianChangShengDailyBilibili
+        WenJianChangShengDailyBilibili(config=self.config, device=self.device).run()
 
     def wait_until(self, future):
         """

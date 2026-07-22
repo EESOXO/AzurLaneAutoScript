@@ -65,6 +65,10 @@ DICT_PACKAGE_TO_ACTIVITY = {
 
     # Tw
     'com.hkmanjuu.azurlane.gp.mc': 'com.manjuu.azurlane.PrePermissionActivity',
+
+    # WenJianChangSheng
+    'com.leiting.wjcs.android': 'com.leiting.wjcs.MainActivity',
+    'com.leiting.wjcs.bilibili': 'com.leiting.wjcs.MainActivity',
 }
 VALID_SERVER_LIST = {
     'cn_android': [

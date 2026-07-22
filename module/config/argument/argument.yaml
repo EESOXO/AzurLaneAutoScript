@@ -25,6 +25,9 @@ Emulator:
     value: auto
     valuetype: str
   PackageName:
+  PackageNameBilibili:
+    value: com.leiting.wjcs.bilibili
+    valuetype: str
     value: auto
     option: [ auto, ]
   ServerName:
@@ -778,3 +781,14 @@ AzurLaneUncensored:
     display: disabled
 GameManager:
   AutoRestart: true
+
+# ==================== WenJianChangSheng ====================
+
+WenJianChangSheng:
+  PackageName:
+    value: com.leiting.wjcs.android
+    valuetype: str
+  PackageNameBilibili:
+    value: com.leiting.wjcs.bilibili
+    valuetype: str
+
